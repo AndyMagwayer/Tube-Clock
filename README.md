@@ -1,4 +1,13 @@
 # Tube Clock
+
+## Tube Clock Browser Demo
+
+The current entry page simulates a tube clock with SVG noise and styled tube and base elements.
+
+Run it as a browser visual. The HTML interface is not an Arduino sketch, a hardware schematic or a bill of materials; don't use the old hardware notes below as assembly instructions.
+
+**Project files:** [index.html](./index.html) · [main.css](./main.css)
+
 <br>
 а
 

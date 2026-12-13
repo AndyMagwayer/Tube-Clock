@@ -1,4 +1,11 @@
 # Tube Clock
+
+## How the time display updates
+
+The active browser clock reads the device's local time using `Date`. [srcipt.js](srcipt.js) (the filename is intentionally linked as it exists) formats 12-hour time and AM/PM, followed by month, day and two-digit year. It updates two layers for each of the 12 glyphs.
+
+The first update runs at load and then every 60 seconds. The timer is relative to page load, not synchronized to the minute boundary; this is a visual local-time demo, not a clock calibration tool.
+
 <br>
 а
 

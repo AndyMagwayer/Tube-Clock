@@ -71,3 +71,7 @@ The Tube Clock project would like to acknowledge and express gratitude to the fo
 The Tube Clock project offers a unique DIY experience for individuals interested in building their own Nixie tube clock. With comprehensive documentation, easy-to-follow instructions, and a passionate community, it provides an opportunity to create a visually stunning and functional timepiece.
 
 If you appreciate vintage aesthetics and the captivating glow of Nixie tubes, the Tube Clock project is a must-try. Start building your own Tube Clock today and add a touch of nostalgia to your living space!
+
+## What the power button switches
+
+The power control in [`index.html`](index.html) toggles the `.off` class on the clock. That changes the appearance via [`main.css`](main.css); it does not stop timekeeping in [`srcipt.js`](srcipt.js). Switching back on reveals the current displayed time rather than resuming a paused clock.

@@ -71,3 +71,7 @@ The Tube Clock project would like to acknowledge and express gratitude to the fo
 The Tube Clock project offers a unique DIY experience for individuals interested in building their own Nixie tube clock. With comprehensive documentation, easy-to-follow instructions, and a passionate community, it provides an opportunity to create a visually stunning and functional timepiece.
 
 If you appreciate vintage aesthetics and the captivating glow of Nixie tubes, the Tube Clock project is a must-try. Start building your own Tube Clock today and add a touch of nostalgia to your living space!
+
+## Keep the two glyph layers paired
+
+Each dynamic position uses two DOM ids, `char<position>1` and `char<position>2`, for its two visual layers. When changing the markup in [`index.html`](index.html), keep both IDs for each position. [`srcipt.js`](srcipt.js) writes the same glyph to both layers; a missing ID can interrupt the remaining updates.

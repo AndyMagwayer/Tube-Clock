@@ -71,3 +71,7 @@ The Tube Clock project would like to acknowledge and express gratitude to the fo
 The Tube Clock project offers a unique DIY experience for individuals interested in building their own Nixie tube clock. With comprehensive documentation, easy-to-follow instructions, and a passionate community, it provides an opportunity to create a visually stunning and functional timepiece.
 
 If you appreciate vintage aesthetics and the captivating glow of Nixie tubes, the Tube Clock project is a must-try. Start building your own Tube Clock today and add a touch of nostalgia to your living space!
+
+## Noon and midnight regression checks
+
+[`srcipt.js`](srcipt.js) chooses AM or PM from the original 24-hour value before converting it for display. A useful pair of checks after changing the formatter: midnight should display 12 AM and midday should display 12 PM. Single-digit hours reserve a space in the first glyph rather than displaying a leading zero.

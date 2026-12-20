@@ -71,3 +71,7 @@ The Tube Clock project would like to acknowledge and express gratitude to the fo
 The Tube Clock project offers a unique DIY experience for individuals interested in building their own Nixie tube clock. With comprehensive documentation, easy-to-follow instructions, and a passionate community, it provides an opportunity to create a visually stunning and functional timepiece.
 
 If you appreciate vintage aesthetics and the captivating glow of Nixie tubes, the Tube Clock project is a must-try. Start building your own Tube Clock today and add a touch of nostalgia to your living space!
+
+## Separate the grain overlay from the clock
+
+[index.html](index.html) uses an inline SVG turbulence filter for the grain. In [main.css](main.css), `#noise-svg` layers it above the clock at 12% opacity and uses `pointer-events: none`. Toggle the SVG in DevTools to compare a clean image without changing the digits or disabling the clock’s control.

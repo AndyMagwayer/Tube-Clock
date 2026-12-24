@@ -71,3 +71,7 @@ The Tube Clock project would like to acknowledge and express gratitude to the fo
 The Tube Clock project offers a unique DIY experience for individuals interested in building their own Nixie tube clock. With comprehensive documentation, easy-to-follow instructions, and a passionate community, it provides an opportunity to create a visually stunning and functional timepiece.
 
 If you appreciate vintage aesthetics and the captivating glow of Nixie tubes, the Tube Clock project is a must-try. Start building your own Tube Clock today and add a touch of nostalgia to your living space!
+
+## Check the US-style date order
+
+The display string in [srcipt.js](srcipt.js) concatenates hour, minutes, AM/PM, then month, day and two-digit year. It replaces leading zeroes of month and day with spaces. Before localizing the clock, check a date where month and day cannot be confused (e.g. 23 December) and update the formatter and date labels together, without moving the corresponding glyph IDs.

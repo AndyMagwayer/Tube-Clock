@@ -71,3 +71,7 @@ The Tube Clock project would like to acknowledge and express gratitude to the fo
 The Tube Clock project offers a unique DIY experience for individuals interested in building their own Nixie tube clock. With comprehensive documentation, easy-to-follow instructions, and a passionate community, it provides an opportunity to create a visually stunning and functional timepiece.
 
 If you appreciate vintage aesthetics and the captivating glow of Nixie tubes, the Tube Clock project is a must-try. Start building your own Tube Clock today and add a touch of nostalgia to your living space!
+
+## Check the final font in the cascade
+
+The body in [main.css](main.css) lists five separate `font-family` declarations in sequence, not one fallback stack. `Digitalism` is the last declaration and therefore wins, with `sans-serif` as its fallback; earlier LCD names do not automatically take over if that font is unavailable. For a reliable digit appearance, use one ordered fallback list and compare the display with the imported stylesheet blocked.

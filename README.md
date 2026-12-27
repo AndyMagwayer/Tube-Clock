@@ -71,3 +71,7 @@ The Tube Clock project would like to acknowledge and express gratitude to the fo
 The Tube Clock project offers a unique DIY experience for individuals interested in building their own Nixie tube clock. With comprehensive documentation, easy-to-follow instructions, and a passionate community, it provides an opportunity to create a visually stunning and functional timepiece.
 
 If you appreciate vintage aesthetics and the captivating glow of Nixie tubes, the Tube Clock project is a must-try. Start building your own Tube Clock today and add a touch of nostalgia to your living space!
+
+## Make the power surface a semantic control
+
+[index.html](index.html) defines the power control as a `.button` div with an inline click handler, rather than a native button. The clock can visually switch states, but that div does not provide native Tab focus or Space/Enter activation. For an accessible adaptation, keep the visual class while using a real named button and synchronize its pressed state with `.clock.off`.

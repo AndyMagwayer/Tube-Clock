@@ -71,3 +71,7 @@ The Tube Clock project would like to acknowledge and express gratitude to the fo
 The Tube Clock project offers a unique DIY experience for individuals interested in building their own Nixie tube clock. With comprehensive documentation, easy-to-follow instructions, and a passionate community, it provides an opportunity to create a visually stunning and functional timepiece.
 
 If you appreciate vintage aesthetics and the captivating glow of Nixie tubes, the Tube Clock project is a must-try. Start building your own Tube Clock today and add a touch of nostalgia to your living space!
+
+## Check refresh timing at the minute boundary
+
+[srcipt.js](srcipt.js) renders immediately and then uses `setInterval(updateTimeAndDate, 60000)`. That interval is anchored to page startup, not to the next clock-minute boundary. If the display is opened at 10:24:45, test whether it still shows 10:24 until approximately 10:25:45. An adaptation can schedule the first tick at the next minute boundary.

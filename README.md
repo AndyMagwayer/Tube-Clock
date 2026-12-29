@@ -71,3 +71,7 @@ The Tube Clock project would like to acknowledge and express gratitude to the fo
 The Tube Clock project offers a unique DIY experience for individuals interested in building their own Nixie tube clock. With comprehensive documentation, easy-to-follow instructions, and a passionate community, it provides an opportunity to create a visually stunning and functional timepiece.
 
 If you appreciate vintage aesthetics and the captivating glow of Nixie tubes, the Tube Clock project is a must-try. Start building your own Tube Clock today and add a touch of nostalgia to your living space!
+
+## Treat repeated glyph layers as decorative rendering
+
+[index.html](index.html) uses a static 8-shaped glyph and two dynamically populated glyph elements in each clock column. The visible result is built from overlapping layers, not three independent values. In an accessible adaptation, expose one human-readable time/date string separately and keep the decorative glyph layers out of the accessible reading order.

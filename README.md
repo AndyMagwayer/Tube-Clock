@@ -71,3 +71,7 @@ The Tube Clock project would like to acknowledge and express gratitude to the fo
 The Tube Clock project offers a unique DIY experience for individuals interested in building their own Nixie tube clock. With comprehensive documentation, easy-to-follow instructions, and a passionate community, it provides an opportunity to create a visually stunning and functional timepiece.
 
 If you appreciate vintage aesthetics and the captivating glow of Nixie tubes, the Tube Clock project is a must-try. Start building your own Tube Clock today and add a touch of nostalgia to your living space!
+
+## Treat idle flicker as an optional visual effect
+
+In [main.css](main.css) the `.clock.off .button` surface still runs `animation: 5s flicker linear infinite`. This is a styled indicator, not a time update from [srcipt.js](srcipt.js). For a low-motion adaptation, disable the flicker without modifying the date/time formatting or the class-toggle logic; verify both on and off visual states.
